@@ -18,16 +18,16 @@
 
 ## 소개
 
-Unity와 Unreal Engine으로 게임 클라이언트와 개발 도구를 만드는 게임 프로그래머 유원석입니다. 구현한 기능은 측정 수치와 테스트로 확인하고, 그 근거를 문서에 남기는 방식으로 작업합니다. 아래 표의 "형태"는 1인 작업인지, 팀 프로젝트에서 어느 부분을 맡았는지, 강의를 기반으로 했는지를 나타냅니다.
+Unity와 Unreal Engine으로 게임 클라이언트와 개발 도구를 만드는 게임 프로그래머 유원석입니다. Unity 도구는 측정 수치와 테스트로 검증했고, 검증하지 못한 범위는 각 저장소 문서에 적어 두었습니다. 아래 표의 "형태"는 1인 작업인지 팀 작업인지(인원), 강의를 기반으로 했는지를 나타냅니다.
 
 ## 개발 도구 프로젝트
 
 | 프로젝트 | 내용 | 형태 | 주요 기술 |
 | --- | --- | --- | --- |
-| [Unity Tool & Editor](https://github.com/youwonsock/tool-unity-editor) | 수천 주체의 길 찾기(FlowField), 경로 이동과 이벤트(TransformPath), Editor 최적화 도구(OptimizeTool). 측정 수치와 테스트 709개로 검증 | 1인 | C#, Unity, Burst·Job System |
+| [Unity Tool & Editor](https://github.com/youwonsock/tool-unity-editor) | 수천 개 주체의 길 찾기(FlowField), 경로 이동과 이벤트(TransformPath), Editor 최적화 도구(OptimizeTool). 측정 수치와 테스트 709개로 검증 | 1인 | C#, Unity, Burst·Job System |
 | [Custom Agent Loop System](https://github.com/youwonsock/custom-agent-loop-system) | 코딩 에이전트의 단계별 실행과 검증을 그래프로 구성하고 돌리는 웹 앱 | 1인 | TypeScript, Fastify, React |
 | [Utility Tools](https://github.com/youwonsock/tool-utility) | 에이전트 작업 위임, 영상 이미지 추출·편집, 경로 분석 도구 모음 | 1인 | Node.js, Python, FFmpeg |
-| [Unreal Editor Plugin](https://github.com/youwonsock/tool-unreal-plugin) | Static Mesh를 여섯 방향에서 촬영하는 CubeShot, FBX와 PBR 텍스처로 내보내는 FBX_Exporter. GUI와 MCP 도구 제공 | 1인 | C++, Unreal Engine 5, Slate |
+| [Unreal Editor Plugin](https://github.com/youwonsock/tool-unreal-plugin) | Static Mesh를 여섯 방향에서 촬영하는 CubeShot, FBX와 PBR 텍스처로 내보내는 FBX_Exporter. GUI와 MCP 도구 제공. Editor 실행 기록은 1.2.0까지이고 2.0.0은 빌드 전 | 1인 | C++, Unreal Engine 5, Slate |
 
 ## 게임 프로젝트
 
