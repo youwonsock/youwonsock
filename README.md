@@ -34,7 +34,7 @@ Unity와 Unreal Engine으로 게임 클라이언트와 개발 도구를 만드�
 | 프로젝트 | 맡은 부분 | 형태 | 주요 기술 |
 | --- | --- | --- | --- |
 | [ECHO](https://github.com/youwonsock/portfolio-ECHO-source-code) | 소리를 파동으로 보여 주는 Echo 시스템과 셰이더, 공통 매니저 | 팀 3명, Steam 출시 | C#, Unity, ShaderLab |
-| [Brutal Takedown Squad](https://github.com/youwonsock/portfolio-unreal-team-portfolio) | TPS 플레이어의 이동·조준·파쿠르, 입력과 Ability 연결(GAS) | 팀 5명 | C++, Unreal Engine 5 |
+| [Brutal Takedown Squad](https://github.com/youwonsock/portfolio-unreal-team-portfolio) | TPS 플레이어의 이동·조준·파쿠르, 입력과 Ability 연결(GAS) | 팀 4명 | C++, Unreal Engine 5 |
 | [Alone Or Together](https://github.com/youwonsock/portfolio-AOT-source-code) | 2인 협동 게임의 플레이어, 그래플링 훅, 협동 차량, 공통 매니저 | 팀 (프로그래머 4명) | C#, Unity, Photon PUN |
 | [Back to The Dungeon](https://github.com/youwonsock/portfolio-back-to-the-dungeon-scripts) | 2D 슈팅 게임의 몬스터와 보스 탄막, 아이템, UI, 무기 발사 로직 | 팀 (프로그래머 3명) | C#, Unity |
 | [DirectX MapTool](https://github.com/youwonsock/portfolio-dx-maptool) | 지형 편집과 렌더링 기능을 갖춘 MapTool | 1인, 강의 기반 | C++, DirectX 11, HLSL |
