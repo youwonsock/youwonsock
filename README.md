@@ -14,28 +14,31 @@
 <img alt="Unity" src="https://img.shields.io/badge/Unity-000000.svg?&style=for-the-badge&logo=unity&logoColor=white"/>
 <img alt="DirectX" src="https://img.shields.io/badge/DirectX-107C10.svg?&style=for-the-badge&logo=microsoft&logoColor=white"/>
 
-### 👇 구현한 프로젝트 👇
-
 </div>
+
+## 소개
+
+Unity와 Unreal Engine으로 게임 클라이언트와 개발 도구를 만드는 게임 프로그래머 유원석입니다. 구현한 기능은 측정 수치와 테스트로 확인하고, 그 근거를 문서에 남기는 방식으로 작업합니다. 아래 표의 "형태"는 1인 작업인지, 팀 프로젝트에서 어느 부분을 맡았는지, 강의를 기반으로 했는지를 나타냅니다.
+
+## 개발 도구 프로젝트
+
+| 프로젝트 | 내용 | 형태 | 주요 기술 |
+| --- | --- | --- | --- |
+| [Unity Tool & Editor](https://github.com/youwonsock/tool-unity-editor) | 수천 주체의 길 찾기(FlowField), 경로 이동과 이벤트(TransformPath), Editor 최적화 도구(OptimizeTool). 측정 수치와 테스트 709개로 검증 | 1인 | C#, Unity, Burst·Job System |
+| [Custom Agent Loop System](https://github.com/youwonsock/custom-agent-loop-system) | 코딩 에이전트의 단계별 실행과 검증을 그래프로 구성하고 돌리는 웹 앱 | 1인 | TypeScript, Fastify, React |
+| [Utility Tools](https://github.com/youwonsock/tool-utility) | 에이전트 작업 위임, 영상 이미지 추출·편집, 경로 분석 도구 모음 | 1인 | Node.js, Python, FFmpeg |
+| [Unreal Editor Plugin](https://github.com/youwonsock/tool-unreal-plugin) | Static Mesh를 여섯 방향에서 촬영하는 CubeShot, FBX와 PBR 텍스처로 내보내는 FBX_Exporter. GUI와 MCP 도구 제공 | 1인 | C++, Unreal Engine 5, Slate |
 
 ## 게임 프로젝트
 
-| 프로젝트명 | 목적 | 주요 기술 |
-| --- | --- | --- |
-| [DirectX MapTool](https://github.com/youwonsock/portfolio-dx-maptool) | Terrain 편집 및 렌더링 기능을 제공하는 MapTool 개발 | C++, DirectX, HLSL |
-| [Brutal Takedown Squad](https://github.com/youwonsock/portfolio-unreal-team-portfolio) | TPS 게임의 플레이어 이동과 입력·Ability 시스템 개발 | C++, Unreal Engine |
-| [ECHO](https://github.com/youwonsock/portfolio-ECHO-source-code) | 3D 공포 퍼즐 어드벤처 게임의 클라이언트 시스템 개발 | C#, Unity |
-| [Alone Or Together](https://github.com/youwonsock/portfolio-AOT-source-code) | 3D 멀티플레이 게임의 공통 관리 및 게임플레이 시스템 개발 | C#, Unity |
-| [Network-2D-Game](https://github.com/youwonsock/portfolio-network-2D-game) | 계정·게임 서버를 연동한 네트워크 게임 시스템 개발 | C#, Unity, .NET |
-| [Back to The Dungeon](https://github.com/youwonsock/portfolio-back-to-the-dungeon-scripts) | 2D 플랫폼 슈팅 게임의 핵심 게임플레이 시스템 개발 | C#, Unity |
-
-## 개발 도구 및 생산성 프로젝트
-
-| 프로젝트명 | 목적 | 주요 기술 |
-| --- | --- | --- |
-| [Unity Tool & Editor](https://github.com/youwonsock/tool-unity-editor) | Unity 기능을 재사용 가능한 도구와 샘플로 분리 | C#, Unity |
-| [Unreal Editor Plugin](https://github.com/youwonsock/tool-unreal-plugin) | 반복적인 리소스 작업 자동화를 위한 Unreal 에디터 플러그인 개발 | C++, Unreal Engine |
-| [Custom Agent Loop System](https://github.com/youwonsock/custom-agent-loop-system) | 코딩 에이전트의 단계별 실행과 검증을 자동화하는 오케스트레이터 개발 | TypeScript, VS Code |
+| 프로젝트 | 맡은 부분 | 형태 | 주요 기술 |
+| --- | --- | --- | --- |
+| [ECHO](https://github.com/youwonsock/portfolio-ECHO-source-code) | 소리를 파동으로 보여 주는 Echo 시스템과 셰이더, 공통 매니저 | 팀 3명, Steam 출시 | C#, Unity, ShaderLab |
+| [Brutal Takedown Squad](https://github.com/youwonsock/portfolio-unreal-team-portfolio) | TPS 플레이어의 이동·조준·파쿠르, 입력과 Ability 연결(GAS) | 팀 5명 | C++, Unreal Engine 5 |
+| [Alone Or Together](https://github.com/youwonsock/portfolio-AOT-source-code) | 2인 협동 게임의 플레이어, 그래플링 훅, 협동 차량, 공통 매니저 | 팀 (프로그래머 4명) | C#, Unity, Photon PUN |
+| [Back to The Dungeon](https://github.com/youwonsock/portfolio-back-to-the-dungeon-scripts) | 2D 슈팅 게임의 몬스터와 보스 탄막, 아이템, UI, 무기 발사 로직 | 팀 (프로그래머 3명) | C#, Unity |
+| [DirectX MapTool](https://github.com/youwonsock/portfolio-dx-maptool) | 지형 편집과 렌더링 기능을 갖춘 MapTool | 1인, 강의 기반 | C++, DirectX 11, HLSL |
+| [Network-2D-Game](https://github.com/youwonsock/portfolio-network-2D-game) | 게임 서버, 계정 서버, Unity 클라이언트 연동 | 1인, 강의 실습 | C#, .NET, Unity |
 
 ## 연락처
 
